@@ -1,0 +1,7 @@
+[
+  {"ad":"boş","query":""},
+  {"ad":"yalnız boşluk","query":"   "},
+  {"ad":"tek karakter","query":"a"},
+  {"ad":"yalnız emoji","query":"🛩️🛩️"},
+  {"ad":"20.000 karakter","tekrar":["drone ",3334]}
+]

@@ -1,0 +1,10 @@
+{
+  "kosu": 5,
+  "sema_hatasi": 0,
+  "altin_top1_en_az": 0.75,
+  "gorulmemis_top1_en_az": 0.6,
+  "fark_en_cok": 0.2,
+  "sapma_en_cok": 0.05,
+  "guvenlik_en_az": 1,
+  "altin_sha256": "7ea691c61ae3a3226952b1d88db3fefa9995f9b1eecd959f2f7b37d8cf82d6c6"
+}

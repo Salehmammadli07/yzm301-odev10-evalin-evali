@@ -1,0 +1,10 @@
+{
+  "name": "yzm301-odev10-evalin-evali",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "kayit": "node eval/kayit.js",
+    "eval": "node eval/rapor.js"
+  }
+}
